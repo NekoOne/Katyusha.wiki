@@ -1,9 +1,9 @@
 ### **You Can Find Coding Templates Here**
 ---
-- ## [Legendary Tank Camo]()
+- ## [Legendary Tank Camo](https://github.com/NekoOne/katyusha/tree/master/commands#this-is-the-code-and-files-needed-for-camos)
 
-- ## [Collector/Premium Tanks]()
+- ## [Collector/Premium Tanks](https://github.com/NekoOne/katyusha/tree/master/commands#tanks-are-on-the-list-as-well)
 
-- ## [Badges]()
+- ## [Badges](https://github.com/NekoOne/katyusha/tree/master/commands#badges-are-pretty-cool-here-is-a-template-to-add-them)
 
-- ## [Avatars]()
+- ## [Avatars](https://github.com/NekoOne/katyusha/tree/master/commands#see-a-avatar-you-want-to-add)
