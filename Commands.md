@@ -1,6 +1,6 @@
 ### A List of the Hundreds of Commands This Bot Has
 ---
-- ## [Attachments]()
+- ## [Attachments](https://github.com/NekoOne/katyusha/wiki/Attachments)
 - ## [Legendary Camos]()
 - ## [Badges]()
 - ## [Collector Tanks]()
