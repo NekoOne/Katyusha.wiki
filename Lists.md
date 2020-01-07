@@ -1,6 +1,6 @@
 # Don't Know if a Command Exists, this Page Will Help!
 ---
-Since this bot have many commands, I like to make lists of items I still need to add.
+Since this bot has many commands, I like to make lists of items I still need to add.
 
 - [Avatars!](https://github.com/NekoOne/Katyusha/blob/master/lists/avatar.md)
 - [Legendary Camos!](https://github.com/NekoOne/Katyusha/blob/master/lists/legendary%20camos.md)
