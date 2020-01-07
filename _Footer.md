@@ -1,0 +1,1 @@
+Under the [Open Core License ](https://oss.learndesk.app/open-core-license), All Rights Reserved
